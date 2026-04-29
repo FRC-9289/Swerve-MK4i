@@ -50,6 +50,7 @@ package frc.lib.drivers;
 //         this.restoreFactoryDefaults();
 //         this.setSmartCurrentLimit(limit);
 //         this.setInverted(isInverted);
+
 //         this.setIdleMode(mode);
 //         this.getPIDController().setP(kP, 0);
 //         this.getPIDController().setI(kI, 0);

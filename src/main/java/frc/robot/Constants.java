@@ -30,9 +30,9 @@ public final class Constants {
     // Joysticks
     public static final int TRANSLATION_ID = 1;
     public static final int STRAFE_ID = 0;
-    public static final int ROTATION_ID = 2;
+    public static final int ROTATION_ID = 4;
 
-    
+
     //Drivetrain motor/encoder IDs
     public static final int LEFT_FRONT_DRIVE_ID = 3;
     public static final int RIGHT_FRONT_DRIVE_ID = 10;
