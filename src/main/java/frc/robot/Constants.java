@@ -35,12 +35,12 @@ public final class Constants {
 
     //Drivetrain motor/encoder IDs
     public static final int LEFT_FRONT_DRIVE_ID = 3;
-    public static final int RIGHT_FRONT_DRIVE_ID = 10;
+    public static final int RIGHT_FRONT_DRIVE_ID = 4;
     public static final int LEFT_BACK_DRIVE_ID = 8;
     public static final int RIGHT_BACK_DRIVE_ID = 5;
     
     public static final int LEFT_FRONT_TURN_ID = 16;
-    public static final int RIGHT_FRONT_TURN_ID = 12;
+    public static final int RIGHT_FRONT_TURN_ID = 21;
     public static final int LEFT_BACK_TURN_ID = 7;
     public static final int RIGHT_BACK_TURN_ID = 25;
     

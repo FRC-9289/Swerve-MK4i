@@ -32,17 +32,12 @@ public class RobotContainer {
   public static final Joystick driverController = new Joystick(0);
   private final JoystickButton resetHeading_Start = new JoystickButton(driverController, XboxController.Button.kStart.value);
 
-  private final SendableChooser<Command> autoChooser;
-
   /** The container for the robot. Contains subsystems, OI devices, and commands. */
   public RobotContainer() {
     registerNamedCommands();
     configureBindings();
 
     drivetrain.setDefaultCommand(new SwerveDrive());
-
-    autoChooser = AutoBuilder.buildAutoChooser("Two Meters");
-    SmartDashboard.putData("Auto Chooser", autoChooser);
   }
 
   /**
@@ -64,9 +59,8 @@ public class RobotContainer {
    * @return the command to run in autonomous
    */
   public Command getAutonomousCommand() {
-    drivetrain.resetAllEncoders();
     drivetrain.setHeading(0);
-    return autoChooser.getSelected();
+    return null; // Replace with actual autonomous command
   }
 
   public void registerNamedCommands(){

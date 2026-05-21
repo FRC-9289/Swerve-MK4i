@@ -142,6 +142,11 @@ public class Drivetrain extends SubsystemBase {
     SwerveModuleState[] moduleStates = SwerveConstants.DRIVE_KINEMATICS.toSwerveModuleStates(chassisSpeeds, centerOfRotation);
 
     setModuleStates(moduleStates);
+
+    SmartDashboard.putNumber("LF Angle", leftFront.getAbsoluteEncoderAngle());
+    SmartDashboard.putNumber("RF Angle", rightFront.getAbsoluteEncoderAngle());
+    SmartDashboard.putNumber("LB Angle", leftBack.getAbsoluteEncoderAngle());
+    SmartDashboard.putNumber("RB Angle", rightBack.getAbsoluteEncoderAngle());
   }
 
   public void setAllIdleMode(boolean brake){
@@ -160,10 +165,10 @@ public class Drivetrain extends SubsystemBase {
   }
 
   public void resetAllEncoders(){
-    leftFront.resetEncoders();
-    rightFront.resetEncoders();
-    leftBack.resetEncoders();
-    rightBack.resetEncoders();
+    // leftFront.resetEncoders();
+    // rightFront.resetEncoders();
+    // leftBack.resetEncoders();
+    // rightBack.resetEncoders();
   }
 
   public Pose2d getPose(){

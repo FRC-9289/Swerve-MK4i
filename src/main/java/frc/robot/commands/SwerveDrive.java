@@ -29,9 +29,9 @@ public class SwerveDrive extends Command {
   @Override
   public void execute() {
     drivetrain.swerveDrive(
-        -RobotContainer.driverController.getRawAxis(SwerveConstants.TRANSLATION_ID), 
-        -RobotContainer.driverController.getRawAxis(SwerveConstants.STRAFE_ID), 
-        -RobotContainer.driverController.getRawAxis(SwerveConstants.ROTATION_ID),
+        -RobotContainer.driverController.getRawAxis(SwerveConstants.TRANSLATION_ID)*0.5, 
+        -RobotContainer.driverController.getRawAxis(SwerveConstants.STRAFE_ID)*0.5, 
+        -RobotContainer.driverController.getRawAxis(SwerveConstants.ROTATION_ID)*0.5,
         true,
         new Translation2d(),
         true);

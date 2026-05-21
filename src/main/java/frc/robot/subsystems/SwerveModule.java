@@ -51,7 +51,7 @@ public class SwerveModule extends SubsystemBase {
       SparkMaxConfig driveConfig = new SparkMaxConfig();
       driveConfig
       .idleMode(IdleMode.kCoast)
-      .smartCurrentLimit(45)
+      .smartCurrentLimit(35)
       .inverted(driveMotorReversed);
       driveMotor.configure(driveConfig, ResetMode.kResetSafeParameters, PersistMode.kPersistParameters);
 
@@ -70,7 +70,7 @@ public class SwerveModule extends SubsystemBase {
       turnPIDController = new PIDController(SwerveConstants.KP_TURNING, 0, 0);
       turnPIDController.enableContinuousInput(-Math.PI, Math.PI);
 
-      resetEncoders();
+      //resetEncoders();
       lastAngle = getState().angle;
   }
 
@@ -108,7 +108,7 @@ public class SwerveModule extends SubsystemBase {
 
   public void resetEncoders(){
     driveEncoder.setPosition(0);
-    turnEncoder.setPosition(getAbsoluteEncoderAngle() / SwerveConstants.TURN_MOTOR_PCONVERSION);
+    turnEncoder.setPosition(-getAbsoluteEncoderAngle());
   }
 
   public SwerveModuleState getState(){
